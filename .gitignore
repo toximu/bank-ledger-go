@@ -1,0 +1,17 @@
+# Binaries
+bank-server
+bin/
+*.exe
+*.test
+
+# Test coverage
+coverage.out
+
+# Runtime files
+port-file
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
